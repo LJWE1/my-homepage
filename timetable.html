@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나만의 시간표 - 홍길순</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 시간표 전용 추가 스타일 */
+        .timetable-container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+        }
+        .timetable-header {
+            font-family: "Dongle", sans-serif;
+            font-size: 40px;
+            color: #2a80ff;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .timetable {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        .timetable th {
+            background-color: #2a80ff;
+            color: white;
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        .timetable td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            height: 60px;
+        }
+        .timetable .time-col {
+            background-color: #f9f9f9;
+            font-weight: bold;
+            width: 100px;
+        }
+        .subject {
+            font-weight: bold;
+            display: block;
+        }
+        .room {
+            font-size: 11px;
+            color: #666;
+            display: block;
+            margin-top: 5px;
+        }
+        /* 과목별 강조 색상 (선택사항) */
+        .web { background-color: #e3f2fd; }
+        .design { background-color: #fff3e0; }
+        .general { background-color: #f3e5f5; }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #222;
+            color: #fff;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="#">ABOUT ME</a></li>
+            <li><a href="#">NOTICE</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+    </header>
+
+    <div class="timetable-container">
+        <h1 class="timetable-header">📅 나만의 시간표 ver 1.0</h1>
+        
+        <table class="timetable">
+            <thead>
+                <tr>
+                    <th>시간</th>
+                    <th>월</th>
+                    <th>화</th>
+                    <th>수</th>
+                    <th>목</th>
+                    <th>금</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="time-col">1교시</td>
+                    <td class="web"><span class="subject">HTML</span><span class="room">실습실 A</span></td>
+                    <td></td>
+                    <td class="design"><span class="subject">디자인</span><span class="room">미술실</span></td>
+                    <td class="web"><span class="subject">CSS</span><span class="room">실습실 A</span></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td class="time-col">2교시</td>
+                    <td class="web"><span class="subject">HTML</span><span class="room">실습실 A</span></td>
+                    <td class="general"><span class="subject">수학</span></td>
+                    <td class="design"><span class="subject">디자인</span><span class="room">미술실</span></td>
+                    <td class="web"><span class="subject">CSS</span><span class="room">실습실 A</span></td>
+                    <td class="general"><span class="subject">영어</span></td>
+                </tr>
+                <tr>
+                    <td class="time-col">3교시</td>
+                    <td class="general"><span class="subject">국어</span></td>
+                    <td class="general"><span class="subject">수학</span></td>
+                    <td class="web"><span class="subject">JavaScript</span><span class="room">실습실 B</span></td>
+                    <td class="general"><span class="subject">체육</span></td>
+                    <td class="general"><span class="subject">영어</span></td>
+                </tr>
+                <tr>
+                    <td colspan="6" style="background: #eee; height: 40px; font-weight: bold;">점심 시간</td>
+                </tr>
+                <tr>
+                    <td class="time-col">4교시</td>
+                    <td></td>
+                    <td class="web"><span class="subject">프로젝트</span><span class="room">실습실 B</span></td>
+                    <td class="web"><span class="subject">JavaScript</span><span class="room">실습실 B</span></td>
+                    <td></td>
+                    <td class="web"><span class="subject">자율학습</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="index.html" class="back-btn">← 홈으로 돌아가기</a>
+    </div>
+
+    <footer id="footer">
+        <address>&copy; 2026 성일정보고. All rights reserved.</address>
+    </footer>
+</body>
+</html>
